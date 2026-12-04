@@ -38,3 +38,10 @@ Appended automatically by `src/monitor.py`. Each entry is a re-application of th
 - **truthfulqa**: N=5600 (+676 since last run), PR=18.8 vs null 373.8±1.9 (ratio 0.050), rms|R|=0.2913 vs null 0.0584.
 - **gsm8k**: N=5590 (+710 since last run), PR=153.2 vs null 847.5±2.2 (ratio 0.181), rms|R|=0.0906 vs null 0.0345.
 - **hellaswag**: N=5371 (+799 since last run), PR=26.6 vs null 1971.8±7.2 (ratio 0.013), rms|R|=0.2565 vs null 0.0209.
+
+## 2026-12-04
+- **arc**: N=6753 (+593 since last run), PR=25.6 vs null 594.1±2.4 (ratio 0.043), rms|R|=0.2434 vs null 0.0455.
+- **winogrande**: N=6745 (+611 since last run), PR=22.3 vs null 676.3±2.7 (ratio 0.033), rms|R|=0.2619 vs null 0.0413.
+- **truthfulqa**: N=6247 (+647 since last run), PR=18.6 vs null 376.5±1.5 (ratio 0.049), rms|R|=0.2930 vs null 0.0584.
+- **gsm8k**: N=6202 (+612 since last run), PR=155.3 vs null 858.5±2.2 (ratio 0.181), rms|R|=0.0900 vs null 0.0346.
+- **hellaswag**: N=6170 (+799 since last run), PR=26.2 vs null 2076.1±7.4 (ratio 0.013), rms|R|=0.2582 vs null 0.0209.
